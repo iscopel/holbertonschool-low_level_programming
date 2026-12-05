@@ -21,8 +21,12 @@ Conventions:
 
 ## 1. `stack_example.c` (recursion and stack frames)
 
-This program uses **no heap memory**. Every object is either an automatic local
+This program code makes **no heap allocation**. Every object is either an automatic local
 variable (stack) or a string literal (read-only data segment, `.rodata`).
+
+> Correction found in Task 1 (`valgrind_analysis.md`, Correction 1): Valgrind shows
+> `1 allocs, 4,096 bytes`. That block is libc's `stdout` buffer, which is allocated by
+> the first `printf` and freed by libc at `exit()`. It is not owned by the program's code.
 
 ### 1.1 Key execution points
 
