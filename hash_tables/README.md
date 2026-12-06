@@ -14,7 +14,13 @@ bucket) to handle collisions.
 | File | Description |
 |---|---|
 | `hash_tables.h` | Header: data structures and prototypes |
-| `0-hash_table_create.c` | `hash_table_create`: allocates a table with `size` empty buckets |
+| `0-hash_table_create.c` | creates a table with `size` empty buckets |
+| `1-djb2.c` | `hash_djb2`: djb2 hash function |
+| `2-key_index.c` | `key_index`: index of a key (`hash % size`) |
+| `3-hash_table_set.c` | adds or updates a key/value pair (new nodes at the head of the list) |
+| `4-hash_table_get.c` | returns the value of a key, or NULL |
+| `5-hash_table_print.c` | prints the table in Python dict format |
+| `6-hash_table_delete.c` | frees every node, the array and the table |
 
 ## Compilation
 
