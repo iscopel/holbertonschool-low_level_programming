@@ -13,7 +13,15 @@ The head has `prev == NULL` and the tail has `next == NULL`.
 | File | Description |
 |---|---|
 | `lists.h` | Header: `dlistint_t` structure and function prototypes |
-| `0-print_dlistint.c` | `print_dlistint`: prints every node, returns the number of nodes |
+| `0-print_dlistint.c` | prints every node, returns the number of nodes |
+| `1-dlistint_len.c` | returns the number of nodes |
+| `2-add_dnodeint.c` | adds a new node at the beginning |
+| `3-add_dnodeint_end.c` | adds a new node at the end |
+| `4-free_dlistint.c` | frees the whole list |
+| `5-get_dnodeint.c` | returns the node at a given index |
+| `6-sum_dlistint.c` | returns the sum of all values |
+| `7-insert_dnodeint.c` | inserts a new node at a given index |
+| `8-delete_dnodeint.c` | deletes the node at a given index |
 
 ## Compilation
 
